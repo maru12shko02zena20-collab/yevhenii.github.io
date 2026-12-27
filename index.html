@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Євгеній — Створення сайтів</title>
+    <style>
+        :root {
+            --bg: #0b0b0c; --card: #141416; --border: #27272a;
+            --text: #f4f4f5; --muted: #a1a1aa; --accent: #ffffff;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+        html { scroll-behavior: smooth; }
+        body { background: var(--bg); color: var(--text); line-height: 1.6; }
+        .container { max-width: 920px; margin: 0 auto; padding: 0 20px; }
+        header { padding: 20px 0; border-bottom: 1px solid var(--border); position: sticky; top: 0; background: rgba(11,11,12,0.95); }
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-weight: 700; color: var(--text); text-decoration: none; }
+        .nav-links { display: flex; gap: 20px; }
+        .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.95rem; }
+        .nav-links a:hover { color: var(--text); }
+        .hero { padding: 80px 0 70px; }
+        .hero h1 { font-size: 2.5rem; line-height: 1.2; margin-bottom: 16px; max-width: 700px; }
+        .hero p { color: var(--muted); font-size: 1.1rem; max-width: 580px; margin-bottom: 30px; }
+        .btns { display: flex; gap: 12px; flex-wrap: wrap; }
+        .btn { display: inline-block; padding: 12px 24px; border-radius: 8px; font-weight: 600; text-decoration: none; font-size: 0.95rem; }
+        .btn-main { background: var(--accent); color: var(--bg); }
+        .btn-sec { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+        section { padding: 65px 0; border-top: 1px solid var(--border); }
+        h2 { font-size: 1.8rem; margin-bottom: 28px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+        .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 24px; }
+        .card h3 { margin-bottom: 8px; font-size: 1.2rem; }
+        .card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 16px; }
+        .price { font-size: 1.5rem; font-weight: 700; margin: 10px 0; }
+        .contact-box { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 30px; }
+        .contact-box p { color: var(--muted); margin-bottom: 20px; }
+        footer { padding: 30px 0; border-top: 1px solid var(--border); text-align: center; color: var(--muted); font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <a href="#" class="logo">YEVHENII.DEV</a>
+            <div class="nav-links">
+                <a href="#projects">Проєкти</a>
+                <a href="#services">Послуги</a>
+                <a href="#contact">Контакти</a>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+    <section class="hero" style="border: none;">
+        <h1>Розробка сучасних сайтів для бізнесу</h1>
+        <p>Створюю лендінги, сайти-візитівки та адаптивну верстку на чистому коді. Швидке завантаження та зручність на смартфонах.</p>
+        <div class="btns">
+            <a href="#contact" class="btn btn-main">Обговорити проєкт</a>
+            <a href="#projects" class="btn btn-sec">Дивитись роботи</a>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Вибрані проєкти</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>01. Сервісний центр</h3>
+                <p>Односторінковий сайт послуг з ремонту техніки, прайсом та швидкими кнопками зв'язку.</p>
+                <a href="#contact" style="color: #fff; font-size: 0.9rem;">Замовити схожий →</a>
+            </div>
+            <div class="card">
+                <h3>02. Сайт-візитівка</h3>
+                <p>Мінімалістичне портфоліо спеціаліста у темній темі без зайвої графіки.</p>
+                <a href="#contact" style="color: #fff; font-size: 0.9rem;">Замовити схожий →</a>
+            </div>
+            <div class="card">
+                <h3>03. Калькулятор послуг</h3>
+                <p>Інтерактивний розрахунок вартості створення сайту на чистому JavaScript.</p>
+                <a href="#contact" style="color: #fff; font-size: 0.9rem;">Замовити схожий →</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <h2>Послуги та вартість</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Сайт-візитівка</h3>
+                <div class="price">від $80</div>
+                <p>1 сторінка, адаптація під телефони, кнопки месенджерів, запуск на хостингу.</p>
+                <a href="#contact" class="btn btn-sec">Обрати</a>
+            </div>
+            <div class="card">
+                <h3>Лендінг під ключ</h3>
+                <div class="price">від $150</div>
+                <p>Продумана структура, чистий код HTML/CSS/JS, базове SEO та підключення домену.</p>
+                <a href="#contact" class="btn btn-sec">Обрати</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Зв'язатися зі мною</h2>
+        <div class="contact-box">
+            <p>Напишіть мені в месенджер або на пошту, щоб обговорити ваш сайт та розрахувати точну вартість.</p>
+            <div class="btns">
+                <a href="https://t.me" target="_blank" class="btn btn-main">Написати в Telegram</a>
+                <a href="https://github.com" target="_blank" class="btn btn-sec">Мій GitHub</a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">© 2026 Євгеній. Розробка сайтів.</div>
+</footer>
+
+</body>
+</html>
+
